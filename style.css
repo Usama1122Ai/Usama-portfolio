@@ -697,6 +697,37 @@ a.project-card:hover {
     linear-gradient(135deg, #151824, #08090a 62%, #101a1d);
 }
 
+.project-eight {
+  --project-bg:
+    radial-gradient(circle at 72% 20%, rgba(103, 165, 255, 0.72), transparent 25%),
+    linear-gradient(135deg, #14202d, #08090a 62%, #161c28);
+}
+
+.project-nine {
+  --project-bg:
+    radial-gradient(circle at 24% 22%, rgba(255, 179, 71, 0.76), transparent 25%),
+    linear-gradient(135deg, #252016, #08090a 62%, #17201d);
+}
+
+.project-ten {
+  --project-bg:
+    radial-gradient(circle at 72% 20%, rgba(57, 213, 160, 0.72), transparent 25%),
+    radial-gradient(circle at 22% 78%, rgba(128, 169, 255, 0.42), transparent 25%),
+    linear-gradient(135deg, #10221f, #08090a 62%, #111a25);
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+.project-actions .project-link {
+  margin-top: 0;
+}
+
 .project-card span,
 .blog-grid span {
   color: var(--lime);
